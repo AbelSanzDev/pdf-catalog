@@ -1,0 +1,32 @@
+[
+  {
+    "id": "s",
+    "nombre": "Catálogo de Bikinis Talla Small",
+    "descripcion": "Encuentra nuestra selección de bikinis disponibles en talla Small. El catálogo presenta todos los estilos y modelos de la temporada 2024, pensados para quienes buscan el ajuste perfecto en talla pequeña.",
+    "rutaPdf": "/catalogos/s.pdf",
+    "urlSlug": "s",
+    "portada": "/placeholder.svg?height=400&width=300",
+    "fechaPublicacion": "2024-01-15",
+    "categoria": "Talla Small"
+  },
+  {
+    "id": "m",
+    "nombre": "Catálogo de Bikinis Talla Medium",
+    "descripcion": "Descubre todas las opciones en bikinis talla Medium, clasificadas por modelos y colores de moda. Este catálogo especial de ofertas te ayudará a encontrar el bikini ideal para tu talla.",
+    "rutaPdf": "/catalogos/m.pdf",
+    "urlSlug": "m",
+    "portada": "/placeholder.svg?height=400&width=300",
+    "fechaPublicacion": "2024-02-01",
+    "categoria": "Talla Medium"
+  },
+  {
+    "id": "l",
+    "nombre": "Catálogo de Bikinis Talla Large",
+    "descripcion": "Explora la colección premium de bikinis en talla Large. Este catálogo exclusivo reúne diseños elegantes y cómodos, pensados para quienes prefieren la talla grande.",
+    "rutaPdf": "/catalogos/l.pdf",
+    "urlSlug": "l",
+    "portada": "/placeholder.svg?height=400&width=300",
+    "fechaPublicacion": "2024-03-10",
+    "categoria": "Talla Large"
+  }
+]
